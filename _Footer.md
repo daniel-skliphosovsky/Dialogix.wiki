@@ -1,0 +1,1 @@
+Dialogix.Avalonia · [NuGet](https://www.nuget.org/packages/Dialogix.Avalonia) · [GitHub](https://github.com/daniel.skliphosovsky/Dialogix) · [Demo](https://daniel.skliphosovsky.github.io/Dialogix/) · MIT
